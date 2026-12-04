@@ -236,13 +236,19 @@ URL:https://marcadores.rfef.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria
 END:VEVENT
 BEGIN:VEVENT
 UID:algeciras-cf-2026-27-jornada-17@calendario-algeciras
-DTSTAMP:20260824T080648Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261204T155905Z
 SUMMARY:Atlético Madrileño - Algeciras CF
 LOCATION:Estadio por confirmar
-DESCRIPTION:Primera Federación - Grupo 2\\nJornada 17\\nHora pendiente de confirmación oficial
+DESCRIPTION:Primera Federación - Grupo 2\nJornada 17\nHorario oficialmente
+  confirmado (RFEF)
 STATUS:CONFIRMED
+DTSTART;TZID=Europe/Madrid:20261218T190000
+DTEND;TZID=Europe/Madrid:20261218T210000
+LAST-MODIFIED:20261204T155905Z
+SEQUENCE:1
+URL:https://marcadores.rfef.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria
+ =1000120&codgrupo=33836090&codcompeticion=33836088&codtemporada=22&CodJorn
+ ada=&CDetalle=1
 END:VEVENT
 BEGIN:VEVENT
 UID:algeciras-cf-2026-27-jornada-18@calendario-algeciras
