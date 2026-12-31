@@ -284,13 +284,18 @@ URL:https://marcadores.rfef.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria
 END:VEVENT
 BEGIN:VEVENT
 UID:algeciras-cf-2026-27-jornada-20@calendario-algeciras
-DTSTAMP:20260824T080648Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTAMP:20261231T152002Z
 SUMMARY:Real Madrid Castilla - Algeciras CF
 LOCATION:Estadio por confirmar
-DESCRIPTION:Primera Federación - Grupo 2\\nJornada 20\\nHora pendiente de confirmación oficial
+DESCRIPTION:Primera Federación - Grupo 2\nJornada 20\nHorario publicado po
+ r AS\; pendiente de validación oficial
 STATUS:CONFIRMED
+DTSTART;TZID=Europe/Madrid:20270116T130000
+DTEND;TZID=Europe/Madrid:20270116T150000
+LAST-MODIFIED:20261231T152002Z
+SEQUENCE:1
+URL:https://as.com/resultados/futbol/primera_rfef/2026_2027/jornada/grupos_
+ a_20/
 END:VEVENT
 BEGIN:VEVENT
 UID:algeciras-cf-2026-27-jornada-21@calendario-algeciras

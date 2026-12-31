@@ -170,10 +170,12 @@
     },
     {
       "jornada": 20,
-      "date": "2027-01-17",
+      "date": "2027-01-16",
       "home": "Real Madrid Castilla",
       "away": "Algeciras CF",
-      "time": null
+      "time": "13:00",
+      "source": "AS",
+      "source_url": "https://as.com/resultados/futbol/primera_rfef/2026_2027/jornada/grupos_a_20/"
     },
     {
       "jornada": 21,
